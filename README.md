@@ -1,8 +1,8 @@
 # Employee Payroll Database System
 
 ## Intern Information
-- **Name:** BONDADA GAUTHAM SAI
-- **Intern ID:** CITS1588
+- **Name:** CHENNU PURNACHANDRA RAO
+- **Intern ID:** CITS2514
 
 ## Project Overview
 The Employee Payroll Database System is a simple SQL-based project designed to manage employee records, departments, and salary information. It demonstrates fundamental database concepts and SQL operations.
@@ -85,5 +85,5 @@ This project provides a basic understanding of employee payroll management using
 ---
 
 ### Submitted By
-**BONDADA GAUTHAM SAI**  
-**Intern ID: CITS1588**
+**CHENNU PURNACHANDRA RAO**  
+**Intern ID: CITS2514**
